@@ -1,0 +1,32 @@
+{
+  "status": "crashed_after_planner",
+  "conversation_id": "347708187d194cd78a5b075b82d4599f",
+  "done": [
+    {
+      "agent": "Planner",
+      "seal": "0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2",
+      "meko_message": {
+        "status": "accepted",
+        "message_id": "b2c6e6b5153aa357ddd325f2b0fb50db",
+        "conversation_id": "347708187d194cd78a5b075b82d4599f"
+      },
+      "meko_memory": {
+        "results": [
+          {
+            "id": "1f3e546f-d0e8-4d3d-8212-a4df5b4a03c3",
+            "memory": "{\"agent\": \"Planner\", \"chose\": \"Chose two-node LoRa store-and-forward test before live deployment.\", \"conversation_id\": \"347708187d194cd78a5b075b82d4599f\", \"prev_seal\": \"GENESIS\", \"rejected\": \"Rejected cloud-only relay.\", \"saw\": \"Saw a field job: restore offline comms after storm damage.\", \"seal\": \"0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2\", \"why\": \"Offline survival is the requirement; cloud fails when infrastructure is down.\"}",
+            "event": "ADD",
+            "actor_id": null,
+            "role": "user"
+          }
+        ]
+      }
+    }
+  ],
+  "verify": {
+    "ok": true,
+    "entries": 1,
+    "head": "0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2"
+  },
+  "resume": "run again without --crash"
+}

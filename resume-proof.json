@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "conversation_id": "347708187d194cd78a5b075b82d4599f",
+  "done": [
+    {
+      "agent": "Builder",
+      "seal": "54dbba35b263f76565d9515ca743a3e984187e0abfb606c5838fd9b2a4ff8018",
+      "meko_message": {
+        "status": "accepted",
+        "message_id": "3fd3c0fc6c15b5f49bb45830ed384ae7",
+        "conversation_id": "347708187d194cd78a5b075b82d4599f"
+      },
+      "meko_memory": {
+        "results": [
+          {
+            "id": "9b5941e6-d8fa-4b7a-9004-83a23c824aa9",
+            "memory": "{\"agent\": \"Builder\", \"chose\": \"Built node A base and node B field unit with antenna-before-power rule.\", \"conversation_id\": \"347708187d194cd78a5b075b82d4599f\", \"prev_seal\": \"0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2\", \"rejected\": \"Rejected powering radios before antennas.\", \"saw\": \"Saw Planner trace in shared Meko memory and the sealed ledger head.\", \"seal\": \"54dbba35b263f76565d9515ca743a3e984187e0abfb606c5838fd9b2a4ff8018\", \"why\": \"Protects hardware and makes the test repeatable.\"}",
+            "event": "ADD",
+            "actor_id": null,
+            "role": "user"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "Checker",
+      "seal": "ebbf2488930202eb9c1c3ba0a08963d7eaa8af370ea4432333b51424537b57bd",
+      "meko_message": {
+        "status": "accepted",
+        "message_id": "13b4afe9469b0853727e82edb4c7257a",
+        "conversation_id": "347708187d194cd78a5b075b82d4599f"
+      },
+      "meko_memory": {
+        "results": [
+          {
+            "id": "2955bcaa-9940-47a1-9998-3b2f1a01486c",
+            "memory": "{\"agent\": \"Checker\", \"chose\": \"Verified why each choice was made and resumed from the last sealed step after interruption.\", \"conversation_id\": \"347708187d194cd78a5b075b82d4599f\", \"prev_seal\": \"54dbba35b263f76565d9515ca743a3e984187e0abfb606c5838fd9b2a4ff8018\", \"rejected\": \"Rejected restarting from memory alone.\", \"saw\": \"Saw Builder trace, rejected options, and seal chain.\", \"seal\": \"ebbf2488930202eb9c1c3ba0a08963d7eaa8af370ea4432333b51424537b57bd\", \"why\": \"The trace proves the reason; the seal proves it was not quietly rewritten.\"}",
+            "event": "ADD",
+            "actor_id": null,
+            "role": "user"
+          }
+        ]
+      }
+    }
+  ],
+  "verify": {
+    "ok": true,
+    "entries": 3,
+    "head": "ebbf2488930202eb9c1c3ba0a08963d7eaa8af370ea4432333b51424537b57bd"
+  },
+  "meko_search": {
+    "results": [
+      {
+        "id": "1f3e546f-d0e8-4d3d-8212-a4df5b4a03c3",
+        "memory": "{\"agent\": \"Planner\", \"chose\": \"Chose two-node LoRa store-and-forward test before live deployment.\", \"conversation_id\": \"347708187d194cd78a5b075b82d4599f\", \"prev_seal\": \"GENESIS\", \"rejected\": \"Rejected cloud-only relay.\", \"saw\": \"Saw a field job: restore offline comms after storm damage.\", \"seal\": \"0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2\", \"why\": \"Offline survival is the requirement; cloud fails when infrastructure is down.\"}",
+        "hash": "68810ad41b73ba5832bd00c555e18247",
+        "metadata": {
+          "seal": "0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2",
+          "agent": "Planner",
+          "theme": "07",
+          "meko_datapack_id": "d7c65f61-b32e-4863-a8b7-873c59e9418e"
+        },
+        "score": 0.5571522162854569,
+        "created_at": "2026-12-28T17:15:08.496236+00:00",
+        "updated_at": "2026-12-28T17:15:08.496236+00:00",
+        "raw_similarity_score": 0.5571522162854569,
+        "user_id": "43613fdc-8edc-4786-bda5-93632b1232af",
+        "agent_id": "eleven:planner",
+        "run_id": "347708187d194cd78a5b075b82d4599f",
+        "role": "user"
+      },
+      {
+        "id": "9b5941e6-d8fa-4b7a-9004-83a23c824aa9",
+        "memory": "{\"agent\": \"Builder\", \"chose\": \"Built node A base and node B field unit with antenna-before-power rule.\", \"conversation_id\": \"347708187d194cd78a5b075b82d4599f\", \"prev_seal\": \"0ca08945339be453e8bbea0a0679f9be0cf5cea16ae692e30253a0fc495336d2\", \"rejected\": \"Rejected powering radios before antennas.\", \"saw\": \"Saw Planner trace in shared Meko memory and the sealed ledger head.\", \"seal\": \"54dbba35b263f76565d9515ca743a3e984187e0abfb606c5838fd9b2a4ff8018\", \"why\": \"Protects hardware and makes the test repeatable.\"}",
+        "hash": "da939ad2e660d5c9e1d20b8e0e35c56e",
+        "metadata": {
+          "seal": "54dbba35b263f76565d9515ca743a3e984187e0abfb606c5838fd9b2a4ff8018",
+          "agent": "Builder",
+          "theme": "07",
+          "meko_datapack_id": "d7c65f61-b32e-4863-a8b7-873c59e9418e"
+        },
+        "score": 0.441389940708412,
+        "created_at": "2026-12-28T17:15:13.117988+00:00",
+        "updated_at": "2026-12-28T17:15:13.117988+00:00",
+        "raw_similarity_score": 0.441389940708412,
+        "user_id": "43613fdc-8edc-4786-bda5-93632b1232af",
+        "agent_id": "eleven:builder",
+        "run_id": "347708187d194cd78a5b075b82d4599f",
+        "role": "user"
+      },
+      {
+        "id": "2955bcaa-9940-47a1-9998-3b2f1a01486c",
+        "memory": "{\"agent\": \"Checker\", \"chose\": \"Verified why each choice was made and resumed from the last sealed step after interruption.\", \"conversation_id\": \"347708187d194cd78a5b075b82d4599f\", \"prev_seal\": \"54dbba35b263f76565d9515ca743a3e984187e0abfb606c5838fd9b2a4ff8018\", \"rejected\": \"Rejected restarting from memory alone.\", \"saw\": \"Saw Builder trace, rejected options, and seal chain.\", \"seal\": \"ebbf2488930202eb9c1c3ba0a08963d7eaa8af370ea4432333b51424537b57bd\", \"why\": \"The trace proves the reason; the seal proves it was not quietly rewritten.\"}",
+        "hash": "bc08e349110ca92564a17c4ca1b5784d",
+        "metadata": {
+          "seal": "ebbf2488930202eb9c1c3ba0a08963d7eaa8af370ea4432333b51424537b57bd",
+          "agent": "Checker",
+          "theme": "07",
+          "meko_datapack_id": "d7c65f61-b32e-4863-a8b7-873c59e9418e"
+        },
+        "score": 0.4351996782823475,
+        "created_at": "2026-12-28T17:15:19.533780+00:00",
+        "updated_at": "2026-12-28T17:15:19.533780+00:00",
+        "raw_similarity_score": 0.4351996782823475,
+        "user_id": "43613fdc-8edc-4786-bda5-93632b1232af",
+        "agent_id": "eleven:checker",
+        "run_id": "347708187d194cd78a5b075b82d4599f",
+        "role": "user"
+      }
+    ]
+  }
+}

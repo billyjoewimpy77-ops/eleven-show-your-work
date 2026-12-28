@@ -1,0 +1,35 @@
+{
+  "queries": [
+    {
+      "query": "Why reject cloud-only relay storm offline communications?",
+      "seconds": 2.837,
+      "result_chars": 3315,
+      "estimated_tokens": 829
+    },
+    {
+      "query": "Why antenna before power LoRa nodes?",
+      "seconds": 2.584,
+      "result_chars": 2256,
+      "estimated_tokens": 564
+    },
+    {
+      "query": "Why medicine fridge before comfort cooling clinic?",
+      "seconds": 2.425,
+      "result_chars": 3134,
+      "estimated_tokens": 784
+    },
+    {
+      "query": "Why reject summary without seals audit?",
+      "seconds": 2.978,
+      "result_chars": 3429,
+      "estimated_tokens": 857
+    }
+  ],
+  "average_seconds": 2.706,
+  "average_estimated_tokens": 758,
+  "ledger": {
+    "ok": true,
+    "entries": 6,
+    "head": "7b7f5fc1ab68550cba76af877a709453cce88166e7d72b4923fd8f3956f76dcf"
+  }
+}

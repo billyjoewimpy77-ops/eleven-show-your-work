@@ -11,3 +11,6 @@ Honest limit: bench-proven demo, not field-proven radio deployment. No public re
 
 ## Second scenario and metrics
 Clinic power scenario adds Planner, Builder, Checker traces for medicine-first load shedding. See metrics.json for sealed entry count, verification, Meko memory-search time, and estimated search tokens.
+
+## Architecture and benchmark
+See architecture.png and benchmark.json: four why-questions searched in Meko, average time and estimated returned tokens recorded, ledger verification included.

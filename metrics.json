@@ -1,0 +1,14 @@
+{
+  "scenario": "clinic-power",
+  "conversation_id": "41fe74fbe68d4948b14593023f317ba7",
+  "agents": 3,
+  "sealed_entries_total": 6,
+  "verify": {
+    "ok": true,
+    "entries": 6,
+    "head": "7b7f5fc1ab68550cba76af877a709453cce88166e7d72b4923fd8f3956f76dcf"
+  },
+  "memory_search_seconds": 2.381,
+  "search_result_chars": 3132,
+  "estimated_search_tokens_chars_div_4": 783
+}

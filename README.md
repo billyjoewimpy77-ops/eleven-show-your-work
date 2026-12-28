@@ -8,3 +8,6 @@ python3 eleven_show_your_work.py
 python3 eleven_show_your_work.py --verify
 
 Honest limit: bench-proven demo, not field-proven radio deployment. No public repo or submission without William's exact go.
+
+## Second scenario and metrics
+Clinic power scenario adds Planner, Builder, Checker traces for medicine-first load shedding. See metrics.json for sealed entry count, verification, Meko memory-search time, and estimated search tokens.
